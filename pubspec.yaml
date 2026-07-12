@@ -1,0 +1,27 @@
+name: ats_resume_checker
+description: "ATS Resume Keyword Checker — Flutter Web, no backend."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  syncfusion_flutter_pdf: ^28.1.0
+  syncfusion_flutter_core: ^28.1.0
+  file_picker: ^9.0.0
+  google_fonts: ^6.2.0
+  flutter_animate: ^4.5.0
+  percent_indicator: ^4.2.0
+  dotted_border: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
